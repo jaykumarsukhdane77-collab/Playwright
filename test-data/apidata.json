@@ -1,0 +1,78 @@
+
+
+[
+  {
+    "id": 8123788,
+    "name": "Shantanu Reddy",
+    "email": "reddy_shantanu@leannon.test",
+    "gender": "female",
+    "status": "inactive"
+  },
+  {
+    "id": 8123787,
+    "name": "Himadri Nehru",
+    "email": "himadri_nehru@feil.example",
+    "gender": "female",
+    "status": "inactive"
+  },
+  {
+    "id": 8123786,
+    "name": "Shubhaprada Dhawan",
+    "email": "dhawan_shubhaprada@rolfson.test",
+    "gender": "female",
+    "status": "active"
+  },
+  {
+    "id": 8123785,
+    "name": "Ganapati Namboothiri",
+    "email": "ganapati_namboothiri@lueilwitz.test",
+    "gender": "female",
+    "status": "inactive"
+  },
+  {
+    "id": 8123784,
+    "name": "Gov. Sushma Chattopadhyay",
+    "email": "gov_chattopadhyay_sushma@ratke.test",
+    "gender": "female",
+    "status": "inactive"
+  },
+  {
+    "id": 8123783,
+    "name": "Bakula Gowda",
+    "email": "bakula_gowda@dach.test",
+    "gender": "male",
+    "status": "active"
+  },
+  {
+    "id": 8123782,
+    "name": "Gov. Menka Dubashi",
+    "email": "dubashi_gov_menka@rutherford.test",
+    "gender": "female",
+    "status": "active"
+  },
+  {
+    "id": 8123781,
+    "name": "Dr. Soma Shukla",
+    "email": "dr_soma_shukla@lubowitz.example",
+    "gender": "female",
+    "status": "active"
+  },
+  {
+    "id": 8123780,
+    "name": "Dhara Naik",
+    "email": "dhara_naik@deckow.example",
+    "gender": "male",
+    "status": "inactive"
+  },
+  {
+    "id": 8123779,
+    "name": "Devak Kocchar",
+    "email": "kocchar_devak@donnelly.test",
+    "gender": "male",
+    "status": "inactive"
+  },
+  {
+    "url":"https://gorest.co.in/public/v2/users"
+  }
+
+]
